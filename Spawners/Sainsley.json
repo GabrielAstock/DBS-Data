@@ -50,6 +50,12 @@
 				"AssetId": 120316874650734,
 				"FleetSize": 2,
 				"MaxStock": 2
+			},
+			{
+				"VariantName": "VOL3",
+				"AssetId": 80617776115887,
+				"FleetSize": 1,
+				"MaxStock": 1
 			}
 		]
 	},
