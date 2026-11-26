@@ -2,10 +2,14 @@ function show(front, rear)
 	script.Parent.Magnet.Front.SurfaceGui.ImageLabel.Image = front
 
 	local rt = script.Parent.Model.Rt
-	if rt:FindFirstChild("R") then
-		rt.R.Frame.Route.Image = front
-	elseif rt:FindFirstChild("C") then
-		rt.C.ImageLabel.Image = front
+	for _, guiName in ipairs({"R", "C"}) do
+		local gui = rt:FindFirstChild(guiName)
+		if gui then
+			local img = gui:FindFirstChildWhichIsA("ImageLabel", true)
+			if img then
+				img.Image = front
+			end
+		end
 	end
 
 	script.Parent.Magnet.Side.SurfaceGui.ImageLabel.Image = rear
