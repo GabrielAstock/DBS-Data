@@ -1,6 +1,13 @@
 function show(front, rear)
 	script.Parent.Magnet.Front.SurfaceGui.ImageLabel.Image = front
-	script.Parent.Model.Rt.C.ImageLabel.Image = front
+
+	local rt = script.Parent.Model.Rt
+	if rt:FindFirstChild("R") then
+		rt.R.Frame.Route.Image = front
+	elseif rt:FindFirstChild("C") then
+		rt.C.ImageLabel.Image = front
+	end
+
 	script.Parent.Magnet.Side.SurfaceGui.ImageLabel.Image = rear
 	script.Parent.Magnet.Rear.SurfaceGui.ImageLabel.Image = rear
 end
@@ -29,7 +36,7 @@ while wait() do
 		show("rbxassetid://131012167099258","rbxassetid://112768456017987")
 
 	elseif script.Parent.Model.Rt.R.Num.Text == "POPPYAPPEAL" then
-        show("rbxassetid://115889063253577","rbxassetid://107206636766530")
+		show("rbxassetid://115889063253577","rbxassetid://107206636766530")
 
 	elseif script.Parent.Model.Rt.R.Num.Text == "TURBOJET" then
 		show("rbxassetid://99864102310398","rbxassetid://128298112195121")
