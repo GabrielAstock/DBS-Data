@@ -16,7 +16,6 @@ function show(front, rear)
 	script.Parent.Magnet.Rear.SurfaceGui.ImageLabel.Image = rear
 end
 
-
 while wait() do
 	if script.Parent.Model.Rt.R.Num.Text == "" or script.Parent.Model.Rt.R.Num.Text == "NIS" then
 		show("rbxassetid://138582744671768","rbxassetid://94001784472040")
